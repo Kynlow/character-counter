@@ -61,7 +61,7 @@
 		</header>
 		<main>
 			<h1>Analyze your text in real-time.</h1>
-			<section class="main-section1">
+			<form class="main-section1">
 				<textarea
 					name="area"
 					id="textarea1"
@@ -71,30 +71,30 @@
 					<div class="article-checkox-div-big">
 						<div class="article-checkox-div">
 							<input type="checkbox" id="checkbox1" />
-							<label for="checkbox1">Exclude Spaces</label>
+							<label for="#checkbox1">Exclude Spaces</label>
 						</div>
 						<div class="article-checkox-div">
 							<input type="checkbox" id="checkbox2" />
-							<label for="checkbox2">Set Character Limit</label>
+							<label for="#checkbox2">Set Character Limit</label>
 						</div>
 					</div>
 					<div class="article-checkox-div">
 						<p>Approx. reading time: 0 minute</p>
 					</div>
 				</article>
-			</section>
+			</form>
 			<section class="main-section2">
 				<article class="main-section2-article">
 					<div class="showingdiv">
-						<h2>00</h2>
+						<h2 id="characters">00</h2>
 						<p class="black">Total Characters</p.black>
 					</div>
 					<div class="showingdiv">
-						<h2>00</h2>
+						<h2 id="words">00</h2>
 						<p class="black">Word Count</p.black>
 					</div>
 					<div class="showingdiv">
-						<h2>00</h2>
+						<h2 id="sentences">00</h2>
 						<p class="black">Sentence Count</p.black>
 					</div>
 				</article>
@@ -102,5 +102,6 @@
                 <p>No characters found. Start typing to see letter density.</p>
 			</section>
 		</main>
+        <script src="app.js"></script>
 	</body>
 </html>

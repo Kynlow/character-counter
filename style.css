@@ -69,6 +69,10 @@ h1 {
 	letter-spacing: -0.6px;
 	color: #e4e4ef;
 }
+#textarea1:focus {
+	border: 2px solid #c27cf8;
+	box-shadow: 0px 0px 10px 0px #d3a0fa;
+}
 .article-checkbox {
 	display: flex;
 	justify-content: space-between;
