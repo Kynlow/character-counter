@@ -104,7 +104,7 @@ label {
 }
 p {
 	font-weight: 400;
-	font-size: 16px;
+	font-size: 18px;
 	color: #e4e4ef;
 }
 .showingdiv {
@@ -121,7 +121,7 @@ h2 {
 	font-size: 64px;
 	color: #12131a;
 }
-h4 {
+.black {
 	font-weight: 400;
 	font-size: 20px;
 	color: #12131a;
@@ -146,4 +146,9 @@ h4 {
 .main-section2-article > .showingdiv:nth-child(3) {
 	background: #fe8159 no-repeat url(assets/shape-111.svg);
 	background-position: 100% 0%;
+}
+h3 {
+	font-weight: 600;
+	font-size: 24px;
+	color: #e4e4ef;
 }
