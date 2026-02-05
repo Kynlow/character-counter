@@ -179,6 +179,78 @@ h3 {
 	display: flex;
 	gap: 8px;
 }
-.textform > *{
-	color: #FE8159;
+.textform > * {
+	color: #fe8159;
+}
+.stats {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+
+.statsp {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.dataStats {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+}
+
+.dataStats > p:first-child {
+	min-width: 20px;
+	font-weight: 500;
+	font-size: 16px;
+	color: #e4e4ef;
+	text-transform: uppercase;
+}
+
+.progressbar {
+	height: 12px;
+	flex: 1;
+	background-color: #21222c;
+	border-radius: 999px;
+}
+
+.progressbarContent {
+	height: 12px;
+	background-color: #d3a0fa;
+	border-radius: 999px;
+	width: 0px;
+}
+
+.dataStats > p:last-child {
+	min-width: 100px;
+	text-align: right;
+	font-weight: 400;
+	font-size: 16px;
+	color: #e4e4ef;
+}
+
+details {
+	margin-top: 8px;
+}
+
+summary {
+	cursor: pointer;
+	color: #e4e4ef;
+	font-weight: 400;
+	font-size: 16px;
+	list-style: none;
+	user-select: none;
+}
+
+summary::-webkit-details-marker {
+	display: none;
+}
+
+summary::before {
+	content: "See more ";
+}
+
+details[open] summary::before {
+	content: "See less ";
 }
